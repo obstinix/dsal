@@ -1,14 +1,8 @@
-# Data Structures and Algorithms (DSA) 
 
-📘 This repository contains **important Data Structures and Algorithms lab programs** as per the **Savitribai Phule Pune University (SPPU) Computer Engineering curriculum**.
-
-The goal of this repository is to provide **clear, well-structured, and well-documented implementations** of core DSA concepts required for **practicals, viva, exams, and interview preparation**.
-
----
 
 ## 📌 Contents
 
-The repository covers the following major DSA topics:
+
 
 ### 1️⃣ Basic Data Structures
 - Arrays and Strings
