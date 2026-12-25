@@ -417,7 +417,7 @@ textarea {
   min-width: 0;
 }
 
-.panel h3 {
+.panel h2 {
   margin-bottom: 0.35rem;
   color: var(--soft);
   font-size: 1rem;

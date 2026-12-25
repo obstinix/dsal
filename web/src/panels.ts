@@ -11,7 +11,7 @@ export function drawPanel(panel: Panel, asBars: boolean): HTMLElement {
     : panel.type === "table" ? drawTable(panel)
     : panel.type === "tree" ? drawTree(panel.roots)
     : drawGraph(panel);
-  return h("section", { class: "panel" }, h("h3", {}, panel.title), content);
+  return h("section", { class: "panel" }, h("h2", {}, panel.title), content);
 }
 
 function drawRow(panel: Extract<Panel, { type: "row" }>, asBars: boolean) {
