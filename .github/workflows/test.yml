@@ -1,0 +1,30 @@
+name: test
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  library:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -B build && cmake --build build -j
+      - run: ctest --test-dir build --output-on-failure
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: npm ci --prefix web
+      # The committed module must match the current source, and so must a fresh build of it.
+      - run: npm test --prefix web
+      - run: pip install ziglang==0.17.1
+      - run: node scripts/build-wasm.mjs
+      - run: npm test --prefix web
+      - run: npm run build --prefix web
