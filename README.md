@@ -6,7 +6,7 @@ The animation is not a separate reimplementation. The C++ code records its own s
 
 ![Quick sort, part way through a partition, next to the C++ line being executed](assets/screenshots/quick-sort.png)
 
-[Demo video (45 seconds)](https://github.com/obstinix/dsal/releases/download/v1.0.0/dsal-demo.mp4)
+[Open the site](https://dsal-xi.vercel.app) | [Demo video (45 seconds)](https://github.com/obstinix/dsal/releases/download/v1.0.0/dsal-demo.mp4)
 
 ## What you can do
 
